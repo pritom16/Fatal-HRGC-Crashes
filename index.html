@@ -14,9 +14,9 @@
 <style>
 /* ------------------------------------------------------------------ tokens */
 :root{
-  --ink:#0d1114;
-  --ink-2:#454f58;
-  --ink-3:#78828b;
+  --ink:#000000;
+  --ink-2:#000000;
+  --ink-3:#000000;
   --paper:#e9edec;
   --panel:#ffffff;
   --rule:#c8d1cd;
@@ -31,7 +31,7 @@
 *{box-sizing:border-box}
 body{
   margin:0;background:var(--paper);color:var(--ink);
-  font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:14.5px;line-height:1.5;
+  font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:16px;line-height:1.5;
   -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
 }
 h1,h2,h3,h4{font-family:"Barlow Condensed",sans-serif;margin:0;font-weight:600;letter-spacing:0}
@@ -40,32 +40,32 @@ button{font:inherit}
 svg text{text-rendering:geometricPrecision}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
 .eyebrow{
-  font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:500;
-  letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);margin:0;
+  font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--ink);margin:0;
 }
 .num{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums}
 
 /* ------------------------------------------------------------------- header */
-.masthead{background:var(--ink);color:#eef2f0;border-bottom:1px solid #000}
+.masthead{background:var(--ink);color:#ffffff;border-bottom:1px solid #000}
 .masthead .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center;padding-top:20px;padding-bottom:20px}
 .masthead h1{
   font-size:clamp(26px,3.4vw,40px);line-height:1;text-transform:uppercase;font-weight:700;
   letter-spacing:.005em;color:#fff;
 }
 .masthead h1 span{color:var(--v-hi)}
-.mast-sub{margin:7px 0 0;max-width:78ch;color:#9fa9a4;font-size:13.5px}
+.mast-sub{margin:7px 0 0;max-width:78ch;color:#ffffff;font-size:15px}
 .mast-meta{margin-top:11px;display:flex;flex-wrap:wrap;gap:0}
 .mast-meta span{
-  font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.11em;text-transform:uppercase;
-  color:#9fa9a4;border-left:1px solid #333c42;padding:1px 12px;
+  font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+  color:#ffffff;border-left:1px solid #333c42;padding:1px 12px;
 }
 .mast-meta span:first-child{border-left:none;padding-left:0}
 .yearstrip{display:flex;align-items:flex-end;gap:7px;height:74px}
 .ybar{width:34px;display:flex;flex-direction:column;justify-content:flex-end;height:100%;gap:4px;text-align:center}
 .ybar .fill{background:var(--v-lo);transition:height .7s cubic-bezier(.2,.8,.2,1)}
 .ybar.peak .fill{background:var(--v-hi)}
-.ybar .n{font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:500;color:#dfe5e2}
-.ybar .yr{font-family:"IBM Plex Mono",monospace;font-size:9.5px;color:#78828b}
+.ybar .n{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:500;color:#ffffff}
+.ybar .yr{font-family:"IBM Plex Mono",monospace;font-size:11px;color:#ffffff}
 .yearlab{margin:0 0 6px;text-align:right}
 
 /* ----------------------------------------------------------- tabs + filters */
@@ -73,39 +73,39 @@ svg text{text-rendering:geometricPrecision}
 .tabrow{display:flex;align-items:stretch;gap:0;flex-wrap:wrap}
 .tab{
   appearance:none;background:none;border:none;border-bottom:2px solid transparent;
-  font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--ink-2);padding:14px 20px 12px;cursor:pointer;white-space:nowrap;
+  font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink);padding:14px 20px 12px;cursor:pointer;white-space:nowrap;
   display:flex;align-items:center;gap:9px;
 }
 .tab:first-child{padding-left:0}
-.tab .ix{color:var(--ink-3);font-size:10px}
+.tab .ix{color:var(--ink);font-size:14.5px}
 .tab:hover{color:var(--ink);background:#f4f7f5}
 .tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
-.tab[aria-selected="true"] .ix{color:var(--v-mid)}
+.tab[aria-selected="true"] .ix{color:var(--ink)}
 
 .filterbar{background:#dfe4e2;border-bottom:1px solid var(--rule)}
 .filterrow{display:flex;gap:0;align-items:center;flex-wrap:wrap}
 .fgroup{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding:9px 18px 9px 0;margin-right:18px;border-right:1px solid var(--rule)}
 .fgroup:last-of-type{border-right:none}
 .chip{
-  font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.06em;
-  border:1px solid var(--rule);background:var(--panel);color:var(--ink-2);
+  font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.06em;
+  border:1px solid var(--rule);background:var(--panel);color:var(--ink);
   padding:4px 10px;cursor:pointer;border-radius:0;transition:background .12s,color .12s,border-color .12s;
 }
-.chip:hover{border-color:var(--ink-3);color:var(--ink)}
+.chip:hover{border-color:var(--ink);color:var(--ink)}
 .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
 .chip.c1[aria-pressed="true"]{background:var(--v-deep);border-color:var(--v-deep)}
 .chip.c2[aria-pressed="true"]{background:var(--v-mid);border-color:var(--v-mid)}
 .chip.c3[aria-pressed="true"]{background:#6f7c14;border-color:#6f7c14}
-.fstatus{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--ink-2);padding:9px 0}
+.fstatus{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--ink);padding:9px 0}
 .fstatus b{color:var(--ink);font-weight:600}
-.linkbtn{background:none;border:none;font-family:"IBM Plex Mono",monospace;font-size:10.5px;
-  text-transform:uppercase;letter-spacing:.1em;color:var(--v-mid);cursor:pointer;padding:2px;margin-left:10px;
+.linkbtn{background:none;border:none;font-family:"IBM Plex Mono",monospace;font-size:12px;
+  text-transform:uppercase;letter-spacing:.1em;color:var(--ink);cursor:pointer;padding:2px;margin-left:10px;
   border-bottom:1px solid currentColor}
 
 /* -------------------------------------------------------------------- misc */
 .notice{display:none;margin:18px 0 0;padding:9px 13px;border:1px solid var(--rule);
-  border-left:2px solid var(--signal);background:var(--panel);font-size:12.5px;color:var(--ink-2)}
+  border-left:2px solid var(--signal);background:var(--panel);font-size:14px;color:var(--ink)}
 .notice.show{display:block}
 .notice.info{border-left-color:var(--v-mid)}
 .notice b{color:var(--ink);font-family:"IBM Plex Mono",monospace;font-weight:600}
@@ -113,8 +113,8 @@ svg text{text-rendering:geometricPrecision}
 .kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--rule);
   border:1px solid var(--rule);margin:18px 0 0}
 .kpi{background:var(--panel);padding:12px 14px}
-.kpi .v{font-family:"IBM Plex Mono",monospace;font-size:27px;line-height:1.05;font-weight:600;letter-spacing:-.02em}
-.kpi.accent .v{color:var(--v-mid)}
+.kpi .v{font-family:"IBM Plex Mono",monospace;font-size:31px;line-height:1.05;font-weight:600;letter-spacing:-.02em;color:var(--ink)}
+.kpi.accent .v{color:var(--ink)}
 .kpi .k{margin-top:4px}
 
 /* ------------------------------------------------------------------- pages */
@@ -123,8 +123,8 @@ svg text{text-rendering:geometricPrecision}
 .pagehead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,410px);gap:40px;align-items:end;
   padding-bottom:14px;border-bottom:1px solid var(--rule);margin-bottom:20px}
 .pagehead h2{font-size:clamp(22px,2.6vw,31px);line-height:1;text-transform:uppercase}
-.pagehead p{margin:8px 0 0;color:var(--ink-2);font-size:13.5px;max-width:70ch}
-.pagehead .note{font-size:12.5px;color:var(--ink-2);margin:6px 0 0}
+.pagehead p{margin:8px 0 0;color:var(--ink);font-size:15px;max-width:70ch}
+.pagehead .note{font-size:14px;color:var(--ink);margin:6px 0 0}
 
 .grid{display:grid;gap:14px;align-items:start}
 .charts{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -136,7 +136,7 @@ svg text{text-rendering:geometricPrecision}
 .card-h{padding:9px 13px 8px;border-bottom:1px solid var(--rule-soft);display:flex;
   justify-content:space-between;align-items:baseline;gap:10px}
 .card-h h3{font-size:17px;text-transform:uppercase;letter-spacing:.015em;line-height:1.1}
-.card-h .sub{font-family:"IBM Plex Mono",monospace;font-size:10px;color:var(--ink-3);
+.card-h .sub{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--ink);
   letter-spacing:.08em;white-space:nowrap;text-transform:uppercase}
 .card-b{padding:6px 8px 10px}
 .plot{width:100%;height:252px}
@@ -145,49 +145,82 @@ svg text{text-rendering:geometricPrecision}
 /* ---------------------------------------------------------------- hex maps */
 .mapcard .card-b{padding:4px 10px 10px}
 .hexmap{width:100%;display:block}
-.hexmap .hexlabel{font-family:"IBM Plex Mono",monospace;font-size:9px;font-weight:600;pointer-events:none}
+.hexmap .hexlabel{font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;pointer-events:none}
 .hexmap .hex{cursor:crosshair}
 .hexmap .hex.sel{stroke:var(--signal);stroke-width:2}
-.legend-t{font-family:"IBM Plex Mono",monospace;font-size:9.5px;fill:var(--ink-2)}
-.mapfoot{display:flex;justify-content:space-between;gap:12px;font-size:10.5px;color:var(--ink-3);
+.legend-t{font-family:"IBM Plex Mono",monospace;font-size:11px;fill:var(--ink)}
+.mapfoot{display:flex;justify-content:space-between;gap:12px;font-size:12px;color:var(--ink);
   font-family:"IBM Plex Mono",monospace;letter-spacing:.05em;text-transform:uppercase;padding:0 2px;flex-wrap:wrap}
-.maploading{padding:78px 12px;text-align:center;color:var(--ink-3);
-  font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.maploading{padding:78px 12px;text-align:center;color:var(--ink);
+  font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}
 
 #tip{
   position:fixed;z-index:200;pointer-events:none;opacity:0;transition:opacity .08s;
-  background:var(--ink);color:#fff;padding:8px 10px;font-size:12px;border:1px solid #000;max-width:220px;
+  background:var(--ink);color:#fff;padding:8px 10px;font-size:13.5px;border:1px solid #000;max-width:220px;
 }
 #tip .tname{font-family:"Barlow Condensed",sans-serif;font-size:16px;text-transform:uppercase;line-height:1}
 #tip .trow{display:flex;justify-content:space-between;gap:16px;font-family:"IBM Plex Mono",monospace;
-  font-size:11px;margin-top:4px;color:#a9b3ad}
+  font-size:12.5px;margin-top:4px;color:#ffffff}
 #tip .trow b{color:#fff;font-weight:500}
 #tip .tdelta{margin-top:5px;padding-top:5px;border-top:1px solid #2c3439;
-  font-family:"IBM Plex Mono",monospace;font-size:11px}
+  font-family:"IBM Plex Mono",monospace;font-size:12.5px}
 
 /* ----------------------------------------------------------- cluster cards */
 .ccard{display:flex;flex-direction:column}
 .ccard .bandtop{height:3px}
 .ccard .card-b{padding:14px 16px 16px;flex:1;display:flex;flex-direction:column}
 .ccard h3{font-size:21px;text-transform:uppercase;line-height:1.05;margin-top:3px}
-.ccard .cn{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--ink-3);letter-spacing:.06em;margin:5px 0 0}
+.ccard .cn{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink);letter-spacing:.06em;margin:5px 0 0}
 .sharebar{height:4px;background:var(--rule-soft);overflow:hidden;margin:10px 0 13px}
 .sharebar span{display:block;height:100%}
-.cdesc{font-size:13px;color:var(--ink-2);margin:0 0 14px}
+.cdesc{font-size:14.5px;color:var(--ink);margin:0 0 14px}
 .traits{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:0}
 .traits li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:baseline;
-  font-size:12.5px;border-top:1px solid var(--rule-soft);padding:6px 0}
-.traits .vs{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--ink-3);white-space:nowrap}
+  font-size:14px;border-top:1px solid var(--rule-soft);padding:6px 0}
+.traits .vs{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink);white-space:nowrap}
 .traits .vs b{color:var(--ink);font-weight:600}
-.traits .cx{color:var(--ink-3)}
+.traits .cx{color:var(--ink)}
 
 /* ------------------------------------------------------------- data table */
 .tablewrap{overflow:auto;max-height:600px;border-top:1px solid var(--rule)}
-table.ct{border-collapse:collapse;width:100%;font-size:12.5px}
+table.ct{border-collapse:collapse;width:100%;font-size:14px}
 table.ct th,table.ct td{padding:5px 12px;text-align:left;border-bottom:1px solid var(--rule-soft)}
 table.ct thead th{
   position:sticky;top:0;background:var(--panel);z-index:2;font-family:"IBM Plex Mono",monospace;
-  font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2);
+  font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink);
+  border-bottom:1px solid var(--rule);font-weight:500;padding-top:8px;padding-bottom:8px}
+table.ct thead th span{color:var(--ink)}
+table.ct td.n{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;
+  text-align:right;white-space:nowrap;width:88px}
+table.ct tr.grp td{background:#eef2f0;font-family:"IBM Plex Mono",monospace;font-size:12px;
+  text-transform:uppercase;letter-spacing:.1em;color:var(--ink);border-bottom:1px solid var(--rule);
+  border-top:1px solid var(--rule);padding-top:7px;padding-bottom:7px}
+table.ct tr.grp .p{color:var(--ink);letter-spacing:.06em}
+table.ct td .cellbar{display:block;height:2px;background:var(--rule-soft);margin-top:3px}
+table.ct td .cellbar i{display:block;height:100%}
+table.ct td.hi .v{font-weight:600;color:var(--ink)}
+table.ct tbody tr:hover td{background:#f6f9f7}
+.tablebar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:10px 13px}
+.tablebar select,.tablebar input{
+  font-family:"IBM Plex Mono",monospace;font-size:13px;padding:5px 8px;border:1px solid var(--rule);
+  border-radius:0;background:var(--panel);color:var(--ink)}
+.tablebar label{font-size:12.5px;color:var(--ink);display:flex;align-items:center;gap:7px;
+  font-family:"IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase}
+
+/* -------------------------------------------------------------- state list */
+.statelist{list-style:none;margin:0;padding:2px 0 0}
+.statelist li{display:grid;grid-template-columns:30px minmax(0,1fr) 40px;gap:10px;align-items:center;
+  padding:4px 0;border-bottom:1px solid var(--rule-soft);font-size:14px}
+.statelist li:last-child{border-bottom:none}
+.statelist .ab{font-family:"IBM Plex Mono",monospace;font-weight:600}
+.statelist .track{height:7px;background:var(--rule-soft)}
+.statelist .track i{display:block;height:100%}
+.statelist .ct{font-family:"IBM Plex Mono",monospace;text-align:right;font-size:13px;font-variant-numeric:tabular-nums}
+.statelist .empty{grid-template-columns:1fr;color:var(--ink);font-family:"IBM Plex Mono",monospace;font-size:12.5px}
+
+footer{background:var(--ink);color:#ffffff;padding:26px 0 34px;font-size:14px;line-height:1.55}
+footer h4{color:#fff;font-size:16px;text-transform:uppercase;margin-bottom:6px;letter-spacing:.02em}
+footer .fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
   border-bottom:1px solid var(--rule);font-weight:500;padding-top:8px;padding-bottom:8px}
 table.ct thead th span{color:var(--ink-3)}
 table.ct td.n{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;
@@ -254,7 +287,7 @@ footer .fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32p
     <div>
       <p class="eyebrow" style="color:#78828b">FARS 2018–2023 · Highway–rail grade crossings</p>
       <h1 style="margin-top:6px">Fatal crashes at the <span>crossing</span></h1>
-      <p class="mast-sub">Every fatal U.S. highway–rail grade crossing crash recorded from 2018 through 2023 — when it happened, what the road looked like, where in the country it was, and which of three crash profiles it belongs to.</p>
+      <p class="mast-sub">Every fatal U.S. highway–rail grade crossing crash recorded from 2018 through 2023, when it happened, what the road looked like, where in the country it was, and which of three crash profiles it belongs to.</p>
       <div class="mast-meta">
         <span>1,088 crashes</span><span>18 attributes</span><span>3 clusters</span><span>50 states + DC</span>
       </div>
